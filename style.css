@@ -1,0 +1,291 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "微軟雅黑", "Noto Sans HK", sans-serif;
+}
+body {
+  background-color: #f8f9fa;
+  color: #222;
+  line-height: 1.7;
+}
+
+/* 導覽列樣式 */
+.navbar {
+  background: #334155;
+  color: white;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+.logo {
+  font-size: 24px;
+}
+.nav-list {
+  display: flex;
+  gap: 26px;
+  flex-wrap: wrap;
+}
+.nav-link {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  transition: 0.3s;
+  cursor: pointer;
+  background: transparent;
+  border: none;
+  font-family: inherit;
+  padding: 4px 0;
+}
+.nav-link:hover {
+  color: #93c5fd;
+}
+.nav-link.active {
+  color: #facc15;
+  font-weight: 600;
+}
+
+/* 每個分頁版面 */
+.page {
+  padding: 50px 40px;
+  min-height: 100vh;
+  border-bottom: 1px solid #ddd;
+  display: none;
+  opacity: 0;
+  transition: opacity 0.5s ease, transform 0.5s ease;
+  transform: translateY(20px);
+}
+.page.active {
+  display: block;
+  opacity: 1;
+  transform: translateY(0);
+}
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+h2 {
+  font-size: 32px;
+  margin: 50px 0 25px;
+  color: #2c3e50;
+  border-left: 5px solid #4774b3;
+  padding-left: 12px;
+}
+h3 {
+  font-size: 20px;
+  margin: 20px 0 10px;
+  color: #34495e;
+}
+p {
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+ul {
+  padding-left: 22px;
+  margin-bottom: 15px;
+}
+
+/* 圖片通用樣式 */
+img {
+  width: 320px;
+  height: auto;
+  border: 3px solid #cbd5e1;
+  border-radius: 6px;
+  margin: 12px 0;
+}
+
+/* 主頁頂部Banner */
+.home-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid #e2e8f0;
+}
+.banner-text {
+  flex: 1;
+}
+.banner-name {
+  font-size: 72px;
+  font-weight: 700;
+  color: #102040;
+  line-height: 1.1;
+  margin-bottom: 24px;
+}
+.banner-slogan {
+  font-size: 22px;
+  color: #222;
+  line-height: 1.6;
+  margin-bottom: 32px;
+  max-width: 480px;
+}
+.banner-line {
+  width: 48px;
+  height: 4px;
+  background-color: #f7b833;
+  margin-bottom: 40px;
+}
+.banner-btn {
+  padding: 18px 42px;
+  background-color: #48a8e6;
+  border: none;
+  border-radius: 999px;
+  color: white;
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+.banner-btn:hover {
+  background-color: #3092d1;
+}
+.banner-avatar {
+  flex-shrink: 0;
+  width: 480px;
+  height: 480px;
+  background-color: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  overflow: hidden;
+}
+.banner-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border: none;
+  border-radius: 0;
+  margin: 0;
+}
+
+.home-img {
+  text-align: center;
+  margin: 30px 0;
+}
+.intro-text {
+  font-size: 17px;
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.about-box,
+.study-box,
+.act-box,
+.contact-box {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 18px;
+  box-shadow: 0 2px 6px #e2e8f0;
+}
+
+.award-group {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+.award-item {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin: 15px 0;
+  flex-wrap: wrap;
+}
+
+.port-group {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+.port-item {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin: 15px 0;
+  flex-wrap: wrap;
+}
+
+.contact-end {
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+footer {
+  background: #334155;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+@media (max-width: 1024px) {
+  .home-banner {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+  .banner-line {
+    margin: 0 auto 40px;
+  }
+  .banner-name {
+    font-size: 52px;
+  }
+  .banner-avatar {
+    width: 360px;
+    height: 360px;
+  }
+}
+
+.section-block {
+  border: 1px solid #dddddd;
+  border-radius: 6px;
+  padding: 24px 16px 16px 16px;
+  margin-bottom: 16px;
+}
+
+.section-title {
+  font-size: 20px;
+  color: #2c3e50;
+  margin-bottom: 12px;
+  font-weight: bold;
+  border-left: none;
+  padding-left: 0;
+}
+
+.activity-container {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.activity-item {
+  flex: 1;
+  min-width: 120px;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.activity-item img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  aspect-ratio: 1 / 1;
+  border: none;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .activity-container {
+    flex-direction: column;
+  }
+}
